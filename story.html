@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#102b35">
+<title>Menelusuri Perpustakaan Kota Tangerang | StoryMap</title>
+<style>
+:root{--ink:#17343b;--muted:#61777a;--cream:#f6f4ed;--paper:#fffefa;--teal:#1c7775;--lime:#d8e7b2;--line:#dce4dc}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.65}
+a{color:inherit}.topbar{position:fixed;z-index:20;top:0;left:0;right:0;display:flex;justify-content:space-between;align-items:center;padding:13px 5vw;background:rgba(16,43,53,.94);color:white;backdrop-filter:blur(12px)}.brand{font-weight:800;letter-spacing:.04em;font-size:.9rem}.topbar a{text-decoration:none;font-size:.88rem;opacity:.9}.progress{position:fixed;z-index:30;top:54px;left:0;height:3px;background:#c9df91;width:0;transition:width .1s}
+.hero{min-height:94vh;display:flex;align-items:end;padding:150px 9vw 9vh;color:white;position:relative;overflow:hidden;background:linear-gradient(90deg,rgba(9,31,38,.88),rgba(9,31,38,.48)),linear-gradient(0deg,rgba(9,31,38,.5),transparent 65%),url('https://images.unsplash.com/photo-1519608487953-e999c86e7455?auto=format&fit=crop&w=2000&q=85') center/cover}
+.hero:after{content:"";position:absolute;inset:auto -10% -35% 45%;height:65%;border:1px solid rgba(255,255,255,.22);border-radius:50%;transform:rotate(-14deg);pointer-events:none}
+.kicker{font-size:.76rem;text-transform:uppercase;letter-spacing:.2em;font-weight:800;color:var(--lime)}h1{font-size:clamp(2.8rem,7vw,6.8rem);line-height:.98;max-width:950px;margin:18px 0 24px;letter-spacing:-.055em}.hero p{max-width:660px;font-size:clamp(1rem,1.6vw,1.2rem);color:#e4eeee}.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}.btn{display:inline-flex;align-items:center;justify-content:center;text-decoration:none;border-radius:999px;padding:12px 21px;font-weight:750;background:var(--lime);color:#203a37}.btn.ghost{background:transparent;border:1px solid rgba(255,255,255,.6);color:white}
+main{overflow:hidden}.intro{max-width:980px;margin:auto;padding:100px 7vw 85px}.eyebrow{color:var(--teal);font-size:.76rem;letter-spacing:.18em;text-transform:uppercase;font-weight:850}.intro h2,.section-copy h2{font-size:clamp(2rem,4vw,3.7rem);line-height:1.08;letter-spacing:-.04em;margin:12px 0 22px}.intro p{font-size:1.12rem;color:var(--muted);max-width:790px}
+.story{display:grid;grid-template-columns:minmax(280px, .85fr) minmax(320px,1.15fr);min-height:620px;background:var(--paper)}.story:nth-child(even){background:#eaf0e8}.story.reverse .visual{order:2}.visual{min-height:420px;position:relative;background-size:cover;background-position:center}.visual:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(13,43,48,.35),transparent 55%)}.visual-label{position:absolute;z-index:1;left:8%;bottom:8%;color:white;font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;font-weight:800}.section-copy{align-self:center;padding:75px clamp(30px,7vw,110px)}.section-copy p{color:var(--muted);font-size:1.05rem}.number{font-size:.8rem;color:var(--teal);font-weight:850;letter-spacing:.15em}.note{border-left:3px solid #9ab66b;padding:12px 0 12px 17px;margin-top:24px;color:#45615d;font-size:.95rem}
+.map-section{padding:90px 5vw 100px;background:#102b35;color:white}.map-head{max-width:1000px;margin:0 auto 30px}.map-head .eyebrow{color:var(--lime)}.map-head h2{font-size:clamp(2.2rem,4.5vw,4.2rem);line-height:1.05;letter-spacing:-.04em;margin:12px 0}.map-head p{color:#c6d6d4;max-width:760px}.map-shell{max-width:1400px;margin:auto;border:1px solid rgba(255,255,255,.18);border-radius:22px;overflow:hidden;background:#fff;box-shadow:0 24px 70px rgba(0,0,0,.22)}.map-toolbar{display:flex;justify-content:space-between;align-items:center;gap:15px;padding:13px 18px;background:#f8faf7;color:var(--ink);font-size:.9rem;flex-wrap:wrap}.map-toolbar a{font-weight:800;color:var(--teal);text-decoration:none}.map-shell iframe{display:block;width:100%;height:min(78vh,760px);min-height:520px;border:0;background:#e8eeea}.map-caption{max-width:1400px;margin:14px auto 0;color:#b9ccca;font-size:.86rem}
+.analysis{padding:100px 7vw;background:#f4f2e9}.analysis-inner{max-width:1100px;margin:auto}.analysis-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:35px}.insight{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:25px}.insight b{display:block;font-size:1.1rem;margin-bottom:8px}.insight p{color:var(--muted);font-size:.95rem;margin:0}
+.closing{padding:110px 8vw;background:#dce8d4;text-align:center}.closing-inner{max-width:850px;margin:auto}.closing h2{font-size:clamp(2.2rem,5vw,4.4rem);line-height:1.05;letter-spacing:-.05em;margin:15px 0}.closing p{color:#536d68;font-size:1.08rem}.footer{background:#102b35;color:#c7d7d3;padding:25px 7vw;display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap;font-size:.85rem}.footer strong{color:white}
+@media(max-width:800px){.topbar{padding:12px 5vw}.hero{min-height:88vh;padding:130px 7vw 8vh}.story{grid-template-columns:1fr;min-height:0}.story .visual{min-height:340px;order:0}.section-copy{padding:48px 8vw 58px}.analysis-grid{grid-template-columns:1fr}.map-section{padding:70px 4vw}.map-shell iframe{height:68vh;min-height:480px}.intro{padding:75px 8vw}.closing{padding:80px 8vw}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+<div class="progress" id="progress"></div>
+<header class="topbar"><div class="brand">STORYMAP · TANGERANG</div><a href="#peta">Jelajahi peta ↓</a></header>
+<section class="hero" id="awal">
+  <div>
+    <div class="kicker">Cerita spasial · Kota Tangerang</div>
+    <h1>Menelusuri Perpustakaan Kota Tangerang</h1>
+    <p>Bagaimana lokasi perpustakaan tersebar di tengah jaringan jalan dan aktivitas perkotaan? Mari menelusurinya melalui cerita, peta, dan sudut pandang geografi.</p>
+    <div class="hero-actions"><a class="btn" href="#pengantar">Mulai perjalanan</a><a class="btn ghost" href="#peta">Langsung ke peta</a></div>
+  </div>
+</section>
+<main>
+<section class="intro" id="pengantar">
+  <div class="eyebrow">01 · Pengantar</div>
+  <h2>Perpustakaan adalah bagian dari ruang kota</h2>
+  <p>Perpustakaan tidak hanya menjadi tempat membaca dan memperoleh informasi. Sebagai fasilitas pelayanan publik, keberadaannya juga berkaitan dengan lokasi permukiman, aktivitas masyarakat, serta kemudahan akses melalui jaringan transportasi dan jalan.</p>
+  <p>Melalui WebGIS ini, kita dapat melihat lokasi perpustakaan bersama jaringan jalan di Kota Tangerang. Peta membantu menghubungkan informasi lokasi dengan konteks keruangan wilayah.</p>
+</section>
+<section class="story">
+  <div class="visual" style="background-image:url('https://images.unsplash.com/photo-1518005020951-eccb494ad742?auto=format&fit=crop&w=1400&q=85')"><span class="visual-label">Kota dan fasilitas publik</span></div>
+  <div class="section-copy"><div class="number">02 / MEMAHAMI WILAYAH</div><h2>Kota yang terus bergerak</h2><p>Kota Tangerang merupakan kawasan perkotaan dengan beragam aktivitas penduduk. Pergerakan sehari-hari, pusat kegiatan, dan kawasan permukiman membentuk kebutuhan terhadap fasilitas publik, termasuk perpustakaan.</p><p>Karena itu, melihat lokasi perpustakaan juga berarti memahami bagaimana fasilitas tersebut berada di dalam struktur ruang kota.</p><div class="note">Pertanyaan utama: apakah lokasi fasilitas mudah ditemukan dan dijangkau dari lingkungan sekitarnya?</div></div>
+</section>
+<section class="story reverse">
+  <div class="visual" style="background-image:url('https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=1400&q=85')"><span class="visual-label">Ruang literasi dan pengetahuan</span></div>
+  <div class="section-copy"><div class="number">03 / PERAN PERPUSTAKAAN</div><h2>Mendekatkan akses terhadap pengetahuan</h2><p>Perpustakaan menyediakan ruang untuk membaca, belajar, mencari informasi, dan mengembangkan literasi. Keberadaan fasilitas ini menjadi salah satu unsur pendukung kualitas kehidupan masyarakat.</p><p>Persebaran lokasi menjadi informasi awal untuk mengenali sebaran layanan. Namun, jumlah titik saja belum cukup untuk menyimpulkan pemerataan atau tingkat aksesibilitas.</p><div class="note">Analisis yang lebih lengkap dapat mempertimbangkan jumlah penduduk, jarak, waktu tempuh, dan kapasitas layanan.</div></div>
+</section>
+<section class="map-section" id="peta">
+  <div class="map-head"><div class="eyebrow">04 · Eksplorasi WebGIS</div><h2>Sekarang, jelajahi petanya</h2><p>Gunakan peta interaktif di bawah untuk menelusuri jaringan jalan dan titik lokasi perpustakaan. Aktifkan atau nonaktifkan layer, geser peta, perbesar tampilan, dan pilih objek untuk melihat informasi yang tersedia.</p></div>
+  <div class="map-shell">
+    <div class="map-toolbar"><strong>WebGIS Perpustakaan Kota Tangerang</strong><a href="https://shafanuraz06-design.github.io/webgis-perpustakaan-kota-tangerang/#12/-6.1163/106.6381" target="_blank" rel="noopener">Buka peta di tab baru ↗</a></div>
+    <iframe title="Peta interaktif jaringan jalan dan perpustakaan Kota Tangerang" src="https://shafanuraz06-design.github.io/webgis-perpustakaan-kota-tangerang/#12/-6.1163/106.6381" loading="lazy" allowfullscreen></iframe>
+  </div>
+  <p class="map-caption">Peta ditampilkan dari WebGIS yang sudah tersedia. Seluruh interaksi peta dilakukan pada tampilan tersebut.</p>
+</section>
+<section class="story">
+  <div class="visual" style="background-image:url('https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=1400&q=85')"><span class="visual-label">Jaringan jalan perkotaan</span></div>
+  <div class="section-copy"><div class="number">05 / JARINGAN JALAN DAN AKSES</div><h2>Lokasi dan keterhubungan</h2><p>Jaringan jalan berperan menghubungkan kawasan tempat tinggal, pusat kegiatan, dan fasilitas publik. Dalam konteks perpustakaan, jaringan jalan dapat menjadi salah satu petunjuk awal untuk memahami keterhubungan lokasi.</p><p>Perlu diingat, kedekatan secara garis lurus tidak selalu sama dengan kemudahan perjalanan. Arah jalan, hambatan, moda transportasi, dan kondisi lalu lintas juga dapat memengaruhi akses.</p><div class="note">Gunakan layer jalan dan lokasi perpustakaan secara bersamaan untuk membaca hubungan keruangan keduanya.</div></div>
+</section>
+<section class="analysis">
+ <div class="analysis-inner"><div class="eyebrow">06 · Membaca informasi spasial</div><h2 style="font-size:clamp(2rem,4vw,3.5rem);line-height:1.08;letter-spacing:-.04em;margin:12px 0">Apa yang bisa kita pelajari?</h2><p style="color:var(--muted);max-width:780px">Peta merupakan titik awal untuk mengajukan pertanyaan geografis. Berikut beberapa aspek yang dapat diamati dari WebGIS dan dikembangkan melalui analisis lanjutan.</p>
+ <div class="analysis-grid">
+  <article class="insight"><b>Persebaran lokasi</b><p>Amati apakah titik perpustakaan terlihat mengelompok pada bagian wilayah tertentu atau tersebar di beberapa kawasan.</p></article>
+  <article class="insight"><b>Keterhubungan jalan</b><p>Perhatikan posisi lokasi terhadap jaringan jalan utama maupun jalan lokal sebagai konteks akses perjalanan.</p></article>
+  <article class="insight"><b>Pemerataan layanan</b><p>Untuk menilai pemerataan, bandingkan lokasi dengan persebaran penduduk, kebutuhan layanan, jarak, dan waktu tempuh.</p></article>
+ </div>
+ </div>
+</section>
+<section class="closing">
+ <div class="closing-inner"><div class="eyebrow">07 · Penutup</div><h2>Membaca kota melalui peta</h2><p>Persebaran perpustakaan memperlihatkan salah satu sisi penting dari ruang perkotaan: bagaimana fasilitas pengetahuan hadir di tengah kehidupan masyarakat. Dengan menggabungkan informasi lokasi dan jaringan jalan, WebGIS membantu kita menelusuri hubungan antara fasilitas publik dan struktur ruang Kota Tangerang.</p><p>Peta bukan hanya alat untuk menemukan tempat, tetapi juga media untuk mengajukan pertanyaan, memahami keterkaitan, dan melihat potensi pengembangan layanan publik.</p><a class="btn" href="#peta">Jelajahi peta kembali ↑</a></div>
+</section>
+</main>
+<footer class="footer"><span><strong>WebGIS Perpustakaan Kota Tangerang</strong> · Storytelling spasial</span><span>Disusun sebagai media eksplorasi informasi geografis</span></footer>
+<script>
+const bar=document.getElementById('progress');
+function updateProgress(){const max=document.documentElement.scrollHeight-innerHeight;bar.style.width=(max>0?(scrollY/max)*100:0)+'%'}
+addEventListener('scroll',updateProgress,{passive:true});updateProgress();
+</script>
+</body>
+</html>
